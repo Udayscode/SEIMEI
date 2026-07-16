@@ -9,3 +9,4 @@ duckduckgo_search
 requests
 ddgs
 PyMuPDF
+docker

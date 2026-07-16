@@ -615,7 +615,7 @@ class LLMClient:
         else:
             payload = {
                 "model": self.model,
-                "messages": payload_msgs,
+                "input": payload_msgs,
             }
             payload.update(self._filter_payload(extra_params))
             if self.using_kyotoai:
